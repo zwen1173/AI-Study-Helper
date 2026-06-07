@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📚 AI Study Helper</h1>
+        <p class="subtitle">Learn English Easily</p>
+
+        <p>Enter an English Word (영어 단어를 입력하세요)</p>
+
+        <input type="text" id="wordInput" placeholder="e.g. apple">
+
+        <button onclick="searchWord()">🔍 Search (검색)</button>
+
+        <div class="quick">
+            <button onclick="fillWord('apple')">Apple</button>
+            <button onclick="fillWord('book')">Book</button>
+            <button onclick="fillWord('student')">Student</button>
+            <button onclick="fillWord('teacher')">Teacher</button>
+        </div>
+
+        <div id="result">
+            <p>💡 Please enter a word and click Search.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
